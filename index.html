@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дебиторка B2B: автоматизация 4 этапов и бюджет запуска (2026)</title>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="deck.css">
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem('deck-theme'); } catch (e) {}
+      if (t !== 'dark' && t !== 'light') t = 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Верхняя панель управления (клавиша H скрывает для чистой записи видео) -->
+  <header class="hud-top" aria-label="Панель управления презентацией">
+    <div class="hud-brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Учёт, контроль и автоматизация · t.me/w_mny (16:9)</span>
+    </div>
+    <div class="hud-actions">
+      <button type="button" class="btn" id="btn-notes" aria-expanded="false" aria-controls="speaker-drawer" title="Панель спикера и дикторский текст (N)">Спикеру (N)</button>
+      <button type="button" class="btn" id="btn-overview" title="Сетка слайдов (G)">Слайды (G)</button>
+      <button type="button" class="btn" id="btn-theme" title="Переключить тему (T)">Светлая тема (T)</button>
+      <button type="button" class="btn" id="btn-hud" title="Скрыть панели для записи видео (H)">Чистый экран (H)</button>
+      <button type="button" class="btn btn-primary" id="btn-print" title="Экспорт в PDF через печать (P)">PDF / Печать</button>
+    </div>
+  </header>
+
+  <!-- Сцена 16:9 -->
+  <main class="stage" aria-live="polite">
+    <div class="viewport" id="viewport">
+
+      <!-- ==================== СЛАЙД 01: ОБЛОЖКА ==================== -->
+      <section class="slide active" data-title="Обложка: Дебиторка B2B и масштаб проблемы">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">
+              <span class="badge badge-success">КАК ВЕРНУТЬ ДОЛГ</span>
+              <span>Учёт, контроль и автоматизация · 2026</span>
+            </div>
+            <h1 class="slide-title-hero">Дебиторка B2B: как автоматизировать<br>четыре этапа урегулирования</h1>
+            <p class="slide-subtitle">От превентивного скоринга и стоп-листов в 1С до претензий по ЭЗП, суда и ФССП — со стеком и бюджетом запуска</p>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <div class="grid-2">
+            <div class="panel">
+              <div class="card-label">Кредиторская задолженность компаний РФ (июнь 2026)</div>
+              <div class="kpi-value kpi-value-accent" style="margin: var(--ds-space-2) 0;">155 трлн ₽</div>
+              <div style="display:flex; align-items:center; gap: var(--ds-space-2); margin-bottom: var(--ds-space-3);">
+                <span class="badge badge-warning">▲ +26% за год (+32 трлн ₽)</span>
+                <span class="card-label">«Эксперт РА», 2026</span>
+              </div>
+              <p class="bullet-desc">Бизнес замещает дорогие банковские кредиты задержками оплат поставщикам — растёт риск цепочки неплатежей.</p>
+            </div>
+
+            <div class="panel">
+              <div class="card-label">Дебиторская задолженность в том же исследовании</div>
+              <div class="kpi-value kpi-value-primary" style="margin: var(--ds-space-2) 0;">~135 трлн ₽</div>
+              <div style="display:flex; align-items:center; gap: var(--ds-space-2); margin-bottom: var(--ds-space-3);">
+                <span class="badge badge-info">▲ +14% за год</span>
+                <span class="card-label">Росстат / «Эксперт РА», 2026</span>
+              </div>
+              <p class="bullet-desc">Чужая кредиторка на 155 трлн ₽ — это ваша дебиторка: задержки оплат по цепочке напрямую бьют по оборотному капиталу.</p>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Разбираем в выпуске:</strong> сквозную автоматизацию всех 4 этапов на РФ-стеке (1С + Контур / Saby + LegalTech), роли ответственных и реальные бюджеты запуска в 2026 году.
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">Возвращаем деньги с минимальными затратами и сохраняем отношения с лояльными партнёрами</span>
+          <span class="tabular">Слайд 01 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 02: КАРТА 4 ЭТАПОВ ==================== -->
+      <section class="slide" data-title="Карта процесса: 4 этапа контроля">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">АРХИТЕКТУРА ПРОЦЕССА</div>
+            <h2 class="slide-title">Четыре этапа контроля взаиморасчётов</h2>
+            <p class="slide-subtitle">Главная экономика автоматизации — закрыть 70–85% проблем на первых двух этапах, до юристов и суда</p>
+          </div>
+          <span class="badge badge-primary">15 точек автоматизации</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="steps-row">
+            <div class="step-card">
+              <div class="step-bar step-bar-aging-1"></div>
+              <div>
+                <span class="badge badge-success" style="margin-bottom: var(--ds-space-3);">До срока оплаты</span>
+                <div class="card-title">1. Превентивный</div>
+                <p class="card-label" style="margin-bottom: var(--ds-space-3);">Продажи, финслужба</p>
+                <ul class="simple-list">
+                  <li>Скоринг и мониторинг (суды, ФССП)</li>
+                  <li>Лимит долга и блок отгрузки</li>
+                  <li>Акты и УПД вовремя через ЭДО</li>
+                  <li>Напоминание за 3–5 дней</li>
+                </ul>
+              </div>
+              <div class="card-label" style="padding-top: var(--ds-space-3); border-top: 1px solid var(--ds-border);">
+                Стек: 1С + 1СПАРК / Фокус + ЭДО
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-bar step-bar-aging-2"></div>
+              <div>
+                <span class="badge badge-warning" style="margin-bottom: var(--ds-space-3);">1–30 дней</span>
+                <div class="card-title">2. Мягкое взыскание</div>
+                <p class="card-label" style="margin-bottom: var(--ds-space-3);">Менеджеры, спец. по ПДЗ</p>
+                <ul class="simple-list">
+                  <li>Звонок и письмо в 1–3 день</li>
+                  <li>Акт сверки (фиксация долга)</li>
+                  <li>График платежей, взаимозачёт</li>
+                  <li>Приостановка новых отгрузок</li>
+                </ul>
+              </div>
+              <div class="card-label" style="padding-top: var(--ds-space-3); border-top: 1px solid var(--ds-border);">
+                Стек: 1С + Битрикс24 + Автосверка
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-bar step-bar-aging-3"></div>
+              <div>
+                <span class="badge badge-accent" style="margin-bottom: var(--ds-space-3);">30–60 дней</span>
+                <div class="card-title">3. Досудебное</div>
+                <p class="card-label" style="margin-bottom: var(--ds-space-3);">Юристы, СБ</p>
+                <ul class="simple-list">
+                  <li>Претензия с неустойкой + 30 дн. АПК</li>
+                  <li>Медиация и контроль графика</li>
+                  <li>Коллекторы по агентскому</li>
+                </ul>
+              </div>
+              <div class="card-label" style="padding-top: var(--ds-space-3); border-top: 1px solid var(--ds-border);">
+                Стек: Case.one / ПИР + ЭЗП Почты
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-bar step-bar-aging-4"></div>
+              <div>
+                <span class="badge badge-error" style="margin-bottom: var(--ds-space-3);">От 60 дней</span>
+                <div class="card-title">4. Суд и ФССП</div>
+                <p class="card-label" style="margin-bottom: var(--ds-space-3);">Юристы, руководитель</p>
+                <ul class="simple-list">
+                  <li>Приказ / упрощённый / иск</li>
+                  <li>Обеспечительные меры (арест)</li>
+                  <li>Лист в банк или ФССП (ЭИЛ)</li>
+                  <li>Банкротство или списание (007)</li>
+                </ul>
+              </div>
+              <div class="card-label" style="padding-top: var(--ds-space-3); border-top: 1px solid var(--ds-border);">
+                Стек: Мой Арбитр + XSUD + ФНС/ЕФРСБ
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">Каждый следующий этап в 3–5 раз дороже предыдущего по трудозатратам и риску невозврата</span>
+          <span class="tabular">Слайд 02 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 03: ЭТАП 1 ==================== -->
+      <section class="slide" data-title="Этап 1: Превентивный (до срока оплаты)">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">ЭТАП 1 · ДО СРОКА ОПЛАТЫ · МЕНЕДЖЕР ПРОДАЖ И ФИНСЛУЖБА</div>
+            <h2 class="slide-title">Превентивный этап: не отгружаем вслепую</h2>
+          </div>
+          <span class="badge badge-success">До срока оплаты</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="grid-stage">
+            <ul class="bullet-list">
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">1.1 Мониторинг контрагента: отчётность, суды, приставы</span>
+                  <span class="badge badge-primary">1СПАРК / Фокус</span>
+                </div>
+                <p class="bullet-desc">Автоскоринг по ИНН в карточке 1С + фоновые списки наблюдения с алертами о новых исках, ФССП и смене директора.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">1.2 Лимит долга и блок отгрузки при превышении</span>
+                  <span class="badge badge-primary">1С:УТ 11 / КА / ERP</span>
+                </div>
+                <p class="bullet-desc">Флаг в договоре «Запрещать отгрузку при сумме более...»; обход — только по отдельной роли финдиректора/руководителя.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">1.3 Акты и УПД — вовремя и через ЭДО</span>
+                  <span class="badge badge-primary">1С-ЭДО / Диадок / Saby</span>
+                </div>
+                <p class="bullet-desc">Пакетная отправка из 1С и контроль статусов («Подписан» / «Отказ») — снимает отговорку «не получали оригиналы».</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">1.4 Напоминание за 3–5 дней до даты оплаты</span>
+                  <span class="badge badge-primary">Календарь 1С + CRM</span>
+                </div>
+                <p class="bullet-desc">Регламентное задание 1С или робот Битрикс24 шлёт письмо/Telegram со счётом; при оплате цепочка прерывается сама.</p>
+              </li>
+            </ul>
+
+            <aside class="visual-slot">
+              <div>
+                <span class="badge badge-success" style="margin-bottom: var(--ds-space-2);">Как работает в системе</span>
+                <div class="card-title">Автоматический барьер до отгрузки</div>
+              </div>
+              <div class="visual-preview-box">
+                <ol class="flow-steps">
+                  <li class="flow-step"><span class="flow-num">1</span><span>При вводе ИНН 1С показывает «светофор» рисков и ставит клиента на фоновый мониторинг</span></li>
+                  <li class="flow-step"><span class="flow-num">2</span><span>При превышении лимита долга 1С блокирует проведение заказа и отгрузки</span></li>
+                  <li class="flow-step"><span class="flow-num">3</span><span>УПД уходит через ЭДО, а за 3–5 дней до оплаты робот отправляет напоминание со счётом</span></li>
+                </ol>
+              </div>
+              <div class="callout">
+                <strong>Эффект этапа:</strong> отсекаем проблемных покупателей на входе и закрываем до 30–40% «случайных» просрочек без звонков.
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">До 30–40% «случайных» просрочек закрываются простым автонапоминанием за 3 дня до оплаты</span>
+          <span class="tabular">Слайд 03 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 04: ЭТАП 2 ==================== -->
+      <section class="slide" data-title="Этап 2: Мягкое взыскание (1–30 дней)">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">ЭТАП 2 · 1–30 ДНЕЙ ПРОСРОЧКИ · МЕНЕДЖЕРЫ И СПЕЦИАЛИСТ ПО ПДЗ</div>
+            <h2 class="slide-title">Мягкое взыскание: фиксируем долг и стопим отгрузки</h2>
+          </div>
+          <span class="badge badge-warning">1–30 дней</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="grid-stage">
+            <ul class="bullet-list">
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">2.1 Звонок и письмо в первые 1–3 дня просрочки</span>
+                  <span class="badge badge-primary">1С:CRM / Битрикс24</span>
+                </div>
+                <p class="bullet-desc">Отчёт «Задолженность клиентов по срокам» запускает карточку в воронке просрочки: автозадача менеджеру + письмо с актами.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">2.2 Акт сверки — юридическая фиксация суммы</span>
+                  <span class="badge badge-primary">Диадок / Saby / 1С-ЭДО</span>
+                </div>
+                <p class="bullet-desc">Массовая рассылка актов по формату ФНС, автовыделение расхождений и автоответчик в Saby; прерывает срок исковой давности.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">2.3 График платежей, отсрочка, взаимозачёт</span>
+                  <span class="badge badge-primary">1С:УТ 11 / КА / ERP</span>
+                </div>
+                <p class="bullet-desc">Перенос графика оплаты сразу обновляет платёжный календарь; документ «Взаимозачёт» автоподбирает встречные остатки.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">2.4 Приостановка новых отгрузок (стоп-листы)</span>
+                  <span class="badge badge-primary">Сегменты клиентов 1С</span>
+                </div>
+                <p class="bullet-desc">Динамический стоп-лист при просрочке &gt; N дней: заказ и реализация физически не проводятся без прав исключения.</p>
+              </li>
+            </ul>
+
+            <aside class="visual-slot">
+              <div>
+                <span class="badge badge-warning" style="margin-bottom: var(--ds-space-2);">Как работает в системе</span>
+                <div class="card-title">Быстрая реакция без Excel</div>
+              </div>
+              <div class="visual-preview-box">
+                <ol class="flow-steps">
+                  <li class="flow-step"><span class="flow-num">1</span><span>На 1-й день просрочки 1С передаёт статус в CRM: клиенту уходит письмо, менеджеру — задача на звонок</span></li>
+                  <li class="flow-step"><span class="flow-num">2</span><span>Акт сверки через ЭДО подсвечивает расхождения и юридически фиксирует сумму долга</span></li>
+                  <li class="flow-step"><span class="flow-num">3</span><span>При отсутствии оплаты на 7-й день клиент автоматически попадает в стоп-лист отгрузок</span></li>
+                </ol>
+              </div>
+              <div class="callout">
+                <strong>Эффект этапа:</strong> сохраняем лояльных клиентов через перенос графика или взаимозачёт и не наращиваем долг проблемным.
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">Подписанный в ЭДО акт сверки превращает спорный долг в бесспорный для быстрого судебного приказа</span>
+          <span class="tabular">Слайд 04 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 05: ЭТАП 3 ==================== -->
+      <section class="slide" data-title="Этап 3: Досудебное урегулирование (30–60 дней)">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">ЭТАП 3 · 30–60 ДНЕЙ ПРОСРОЧКИ · ЮРИСТЫ И СЛУЖБА БЕЗОПАСНОСТИ</div>
+            <h2 class="slide-title">Досудебное урегулирование: убираем рутину юристов</h2>
+          </div>
+          <span class="badge badge-accent">30–60 дней</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="grid-stage">
+            <ul class="bullet-list">
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">3.1 Претензия с неустойкой; иск — через 30 дней по АПК</span>
+                  <span class="badge badge-primary">Case.one / ПИР + ЭЗП</span>
+                </div>
+                <p class="bullet-desc">Авторасчёт пеней/ст. 395 ГК РФ, генерация претензии по шаблону, отправка через ЭДО или ЭЗП Почты России (118,34 ₽) и автоотсчёт 30 дней по ч. 5 ст. 4 АПК РФ.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">3.2 Сотрудничество продолжается — медиация</span>
+                  <span class="badge badge-primary">Doc.one + «Финансы»</span>
+                </div>
+                <p class="bullet-desc">Переговоры ведёт человек, но система генерирует мировое/медиативное соглашение и контролирует каждый транш графика — при срыве сразу ставит задачу на иск.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">3.3 Сотрудничество прервано — коллекторы по агентскому</span>
+                  <span class="badge badge-primary">Реестр 1С / API</span>
+                </div>
+                <p class="bullet-desc">Автовыгрузка реестра должников (ИНН, первичка, трек-номера претензий) в B2B-агентство без продажи долга с дисконтом; возврат статусов обратно в 1С.</p>
+              </li>
+            </ul>
+
+            <aside class="visual-slot">
+              <div>
+                <span class="badge badge-accent" style="margin-bottom: var(--ds-space-2);">Как работает в системе</span>
+                <div class="card-title">Конвейер претензии и сроков</div>
+              </div>
+              <div class="visual-preview-box">
+                <ol class="flow-steps">
+                  <li class="flow-step"><span class="flow-num">1</span><span>Система сама считает пени и проценты по ст. 395 ГК РФ и формирует претензию по шаблону</span></li>
+                  <li class="flow-step"><span class="flow-num">2</span><span>Отправка через ЭДО или ЭЗП Почты России (118,34 ₽) с сохранением трек-номера и отсчётом 30 дн. АПК</span></li>
+                  <li class="flow-step"><span class="flow-num">3</span><span>Развилка: контроль траншей после медиации либо выгрузка реестра должника коллекторам</span></li>
+                </ol>
+              </div>
+              <div class="callout">
+                <strong>Эффект этапа:</strong> трудозатраты юристов на претензионную рутину снижаются на 50–70%, процессуальные сроки не срываются.
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">По ч. 5 ст. 4 АПК РФ обязательный претензионный срок — 30 дней с даты направления претензии, если договором не задан иной</span>
+          <span class="tabular">Слайд 05 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 06: ЭТАП 4 ==================== -->
+      <section class="slide" data-title="Этап 4: Суд и исполнительное производство (от 60 дней)">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">ЭТАП 4 · ОТ 60 ДНЕЙ ПРОСРОЧКИ · ЮРИСТЫ И РУКОВОДИТЕЛЬ</div>
+            <h2 class="slide-title">Суд, ФССП, банкротство и списание на убытки</h2>
+          </div>
+          <span class="badge badge-error">От 60 дней</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="grid-stage">
+            <ul class="bullet-list">
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">4.1 Приказ, упрощённое или обычное исковое</span>
+                  <span class="badge badge-primary">Мой Арбитр + XSUD / Case.one</span>
+                </div>
+                <p class="bullet-desc">Электронная подача с УКЭП, автозагрузка определений из КАД Арбитр и календарь заседаний без ручного обхода сайтов судов.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">4.2 Обеспечительные меры: арест счетов и имущества</span>
+                  <span class="badge badge-primary">Фокус / СПАРК / Casebook</span>
+                </div>
+                <p class="bullet-desc">Триггерный мониторинг вывода активов (смена директора, граф связей, вал исков) формирует доказательную базу для ст. 90 АПК РФ.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">4.3 Лист в банк должника или в ФССП</span>
+                  <span class="badge badge-primary">ЭИЛ + ФНС + Госуслуги/API</span>
+                </div>
+                <p class="bullet-desc">Запрос открытых счетов в ФНС → лист напрямую в банк, либо ЭИЛ через суд в ФССП (СМЭВ) + мониторинг производств по API.</p>
+              </li>
+              <li class="bullet-item">
+                <div class="bullet-head">
+                  <span class="bullet-title">4.4 Банкротство или списание на убытки</span>
+                  <span class="badge badge-primary">ЕФРСБ + 1С:БП (сч. 63 / 007)</span>
+                </div>
+                <p class="bullet-desc">Алерты о банкротстве на Федресурсе; в 1С:БП авторасчёт резерва (Дт 91.02 — Кт 63), списание безнадёжного долга и забалансовый учёт на счёте 007 (5 лет).</p>
+              </li>
+            </ul>
+
+            <aside class="visual-slot">
+              <div>
+                <span class="badge badge-error" style="margin-bottom: var(--ds-space-2);">Как работает в системе</span>
+                <div class="card-title">От иска до списания без потерь</div>
+              </div>
+              <div class="visual-preview-box">
+                <ol class="flow-steps">
+                  <li class="flow-step"><span class="flow-num">1</span><span>Подача иска в «Мой Арбитр» с УКЭП и автозагрузка определений из КАД в XSUD / Case.one</span></li>
+                  <li class="flow-step"><span class="flow-num">2</span><span>Мониторинг вывода активов (Фокус) → арест счетов; запрос счетов в ФНС → лист в банк или ЭИЛ в ФССП</span></li>
+                  <li class="flow-step"><span class="flow-num">3</span><span>Алерт ЕФРСБ о банкротстве + автоматический резерв (сч. 63) и списание на забалансовый счёт 007 в 1С</span></li>
+                </ol>
+              </div>
+              <div class="callout">
+                <strong>Эффект этапа:</strong> бесспорные долги взыскиваются приказом (пошлина 50%), а безнадёжные легально уменьшают налог на прибыль.
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">Правильный резерв и списание безнадёжного долга в 1С легально снижают налог на прибыль</span>
+          <span class="tabular">Слайд 06 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 07: МАТРИЦА СТЕКА ==================== -->
+      <section class="slide" data-title="Сводная матрица инструментов РФ-стека">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">ЕДИНАЯ КАРТИНА СТЕКА</div>
+            <h2 class="slide-title">Какие системы закрывают каждый этап</h2>
+            <p class="slide-subtitle">Универсальный РФ-стек: ядро учёта остаётся в 1С, вокруг подключаются проверка, ЭДО, CRM и LegalTech</p>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <div class="card" style="padding: var(--ds-space-4);">
+            <table class="ds-table">
+              <thead>
+                <tr>
+                  <th style="width: 19%;">Этап</th>
+                  <th style="width: 28%;">1С (учёт и контроль)</th>
+                  <th style="width: 26%;">Контур / Saby (СБИС)</th>
+                  <th style="width: 27%;">CRM / LegalTech / Госсервисы</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="badge badge-success">1. Превентивный</span></td>
+                  <td>1СПАРК Риски, лимиты и запрет отгрузки в УТ 11/ERP, 1С-ЭДО, платёжный календарь</td>
+                  <td class="muted">Контур.Фокус (модуль 1С / API), Диадок для 1С, Saby Profile и ЭДО</td>
+                  <td class="muted">Битрикс24 (роботы-напоминания), SMS / Telegram-боты, 42Clouds</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-warning">2. Мягкое (1–30 дн.)</span></td>
+                  <td>Отчёт по срокам ПДЗ, 1С-ЭДО, 1С:Сверка 2.0, графики оплаты, «Взаимозачёт», стоп-листы</td>
+                  <td class="muted">Контур.Диадок (подсветка расхождений), Saby Автосверка (автоответчик)</td>
+                  <td class="muted">Смарт-процесс просрочки в Битрикс24, 1С:CRM / модуль АКАМ</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-accent">3. Досудебное (30–60)</span></td>
+                  <td>Модули ПИР в 1С, 1С:Документооборот, выгрузка реестров должников</td>
+                  <td class="muted">ЭДО (отправка претензий), Контур.Фокус (скоринг перед иском)</td>
+                  <td class="muted">Case.one + Doc.one (претензии, 30 дн. АПК, «Финансы»), ЭЗП Почты, B2B-коллекторы</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-error">4. Суд и ФССП (60+)</span></td>
+                  <td>Сбор пакета в суд, резерв по сомнительным долгам (сч. 63), списание (91.02 / 007)</td>
+                  <td class="muted">Контур.Фокус (арбитраж, граф связей, банкротство ЕФРСБ)</td>
+                  <td class="muted">Мой Арбитр, XSUD, Case.one, ЭИЛ + Госуслуги / СМЭВ ФССП, запросы ФНС</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="grid-3">
+            <div class="panel">
+              <div class="card-label">Правило 1</div>
+              <div class="card-title" style="margin-top: var(--ds-space-1);">Единый источник правды — 1С</div>
+              <p class="bullet-desc">Сумма долга, оплаты из банка и дата просрочки считаются только в 1С; CRM и LegalTech получают статусы по обмену.</p>
+            </div>
+            <div class="panel">
+              <div class="card-label">Правило 2</div>
+              <div class="card-title" style="margin-top: var(--ds-space-1);">Не дублировать вендоров</div>
+              <p class="bullet-desc">Обычно выбирают одну ветку ЭДО+проверки (1С+Контур либо 1С+Saby) — роуминг закрывает остальных контрагентов.</p>
+            </div>
+            <div class="panel">
+              <div class="card-label">Правило 3</div>
+              <div class="card-title" style="margin-top: var(--ds-space-1);">LegalTech — по порогу дел</div>
+              <p class="bullet-desc">При &lt; 20 судов/год хватает «Мой Арбитр» + CRM; XSUD и Case.one окупаются при потоке и штатном юротделе.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">Связка 1С + ЭДО + CRM + LegalTech закрывает все 15 точек контроля взаиморасчётов</span>
+          <span class="tabular">Слайд 07 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 08: БИЗНЕС-ПРОЦЕСС С ОТВЕТСТВЕННЫМИ ==================== -->
+      <section class="slide" data-title="Пример бизнес-процесса: дорожки ответственных (Swimlane)">
+        <div class="slide-head" style="margin-bottom: var(--ds-space-3);">
+          <div>
+            <div class="slide-eyebrow">ПРИМЕР БИЗНЕС-ПРОЦЕССА · МАТРИЦА ОТВЕТСТВЕННОСТИ И ЭСКАЛАЦИИ</div>
+            <h2 class="slide-title">Кто за что отвечает на каждом этапе</h2>
+          </div>
+          <span class="badge badge-primary">5 ролей · жёсткие точки передачи</span>
+        </div>
+
+        <div class="slide-body" style="gap: var(--ds-space-3);">
+          <div class="swimlane" role="region" aria-label="Схема бизнес-процесса по ответственным">
+            <!-- Шапка колонок -->
+            <div class="swim-col-corner">Ответственный / роль</div>
+            <div class="swim-col-head">
+              <div class="step-bar step-bar-aging-1"></div>
+              <span>1. Превентивный</span>
+              <span class="card-label">до срока</span>
+            </div>
+            <div class="swim-col-head">
+              <div class="step-bar step-bar-aging-2"></div>
+              <span>2. Мягкое</span>
+              <span class="card-label">1–30 дн.</span>
+            </div>
+            <div class="swim-col-head">
+              <div class="step-bar step-bar-aging-3"></div>
+              <span>3. Досудебное</span>
+              <span class="card-label">30–60 дн.</span>
+            </div>
+            <div class="swim-col-head">
+              <div class="step-bar step-bar-aging-4"></div>
+              <span>4. Суд и ФССП</span>
+              <span class="card-label">60+ дн.</span>
+            </div>
+
+            <!-- Дорожка 1: Робот -->
+            <div class="swim-role swim-role-auto">
+              <div class="swim-role-title">Робот (1С / CRM / ЭДО)</div>
+              <div class="swim-role-sub">Автоматика 24/7 без ручной рутины</div>
+            </div>
+            <div class="swim-cell swim-cell-auto">
+              <span class="swim-tag swim-tag-auto">Авто · −3–5 дн.</span>
+              <span>Скоринг ИНН, отправка УПД по ЭДО и напоминание со счётом</span>
+            </div>
+            <div class="swim-cell swim-cell-auto">
+              <span class="swim-tag swim-tag-auto">Авто · +1 / +7 дн.</span>
+              <span>Письмо + задача менеджеру; <strong>авто-стоп отгрузки</strong> по лимиту</span>
+            </div>
+            <div class="swim-cell swim-cell-auto">
+              <span class="swim-tag swim-tag-auto">Авто · +30 дн.</span>
+              <span>Расчёт пеней, черновик претензии ЭЗП и таймер 30 дн. АПК</span>
+            </div>
+            <div class="swim-cell swim-cell-auto">
+              <span class="swim-tag swim-tag-auto">Авто · 60+ дн.</span>
+              <span>Трекинг КАД / ФССП / ЕФРСБ, расчёт резерва (сч. 63) в 1С</span>
+            </div>
+
+            <!-- Дорожка 2: Менеджер продаж -->
+            <div class="swim-role">
+              <div class="swim-role-title">Менеджер продаж</div>
+              <div class="swim-role-sub">Отношения и первичный контакт</div>
+            </div>
+            <div class="swim-cell">
+              <span>Запрашивает лимит, контролирует подписание УПД клиентом</span>
+            </div>
+            <div class="swim-cell">
+              <span class="swim-tag">SLA: 1–3 день</span>
+              <span>Звонок должнику, фиксация даты оплаты или заявки на отсрочку</span>
+            </div>
+            <div class="swim-cell swim-cell-muted">
+              <span>Отгрузки закрыты; передаёт переписку и контекст юристам</span>
+            </div>
+            <div class="swim-cell swim-cell-muted">
+              <span>Не участвует (все контакты ведутся через юридический отдел)</span>
+            </div>
+
+            <!-- Дорожка 3: Финслужба / Бухгалтерия -->
+            <div class="swim-role">
+              <div class="swim-role-title">Финслужба / Бухгалтерия</div>
+              <div class="swim-role-sub">Лимиты, сверка и учёт долга</div>
+            </div>
+            <div class="swim-cell">
+              <span>Утверждает лимит долга и график оплаты в договоре 1С</span>
+            </div>
+            <div class="swim-cell">
+              <span class="swim-tag">Фиксация суммы</span>
+              <span>Акт сверки по ЭДО, оформление взаимозачёта или нового графика</span>
+            </div>
+            <div class="swim-cell">
+              <span>Выверяет итоговое сальдо и собирает пакет первички к претензии</span>
+            </div>
+            <div class="swim-cell">
+              <span>Списание безнадёжного долга (63 / 91.02) и учёт на счёте 007</span>
+            </div>
+
+            <!-- Дорожка 4: Юрист / СБ -->
+            <div class="swim-role">
+              <div class="swim-role-title">Юрист / СБ</div>
+              <div class="swim-role-sub">Правовое взыскание и защита активов</div>
+            </div>
+            <div class="swim-cell">
+              <span>Проверяет красные риск-маркеры при крупном лимите</span>
+            </div>
+            <div class="swim-cell swim-cell-muted">
+              <span>Подключается на 15–20 день, если клиент не выходит на связь</span>
+            </div>
+            <div class="swim-cell">
+              <span class="swim-tag">Ч. 5 ст. 4 АПК</span>
+              <span>Отправка претензии, медиация либо выгрузка реестра коллекторам</span>
+            </div>
+            <div class="swim-cell">
+              <span>Приказ / иск (Мой Арбитр), арест счетов, ЭИЛ → банк или ФССП</span>
+            </div>
+
+            <!-- Дорожка 5: Руководитель / Финдиректор -->
+            <div class="swim-role">
+              <div class="swim-role-title">Руководитель / Финдир</div>
+              <div class="swim-role-sub">Исключения и ключевые решения</div>
+            </div>
+            <div class="swim-cell">
+              <span>Согласует кредитные лимиты выше типовой матрицы</span>
+            </div>
+            <div class="swim-cell swim-cell-gate">
+              <span class="swim-tag swim-tag-gate">Точка контроля</span>
+              <span><strong>Единственный, кто вправе снять стоп-лист</strong> в 1С</span>
+            </div>
+            <div class="swim-cell swim-cell-gate">
+              <span class="swim-tag swim-tag-gate">Развилка</span>
+              <span>Выбор пути: медиация (сохраняем клиента) или коллекторы / суд</span>
+            </div>
+            <div class="swim-cell swim-cell-gate">
+              <span class="swim-tag swim-tag-gate">Финал</span>
+              <span>Решение о банкротстве должника или списании на убытки</span>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Главное правило процесса:</strong> менеджер продаёт, робот напоминает и блокирует, бухгалтерия фиксирует сумму, юрист взыскивает, руководитель утверждает исключения — роли не дублируются и не перекладывают ответственность.
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">Чёткие точки передачи (день +1, +7, +20, +30, +60) исключают «зависшую» дебиторку между отделами</span>
+          <span class="tabular">Слайд 08 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 09: ПРАЙСЫ 2026 ==================== -->
+      <section class="slide" data-title="Прайс-справочник систем на 2026 год">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">СТОИМОСТЬ ИНСТРУМЕНТОВ · ПРАЙСЫ РФ НА 2026 ГОД</div>
+            <h2 class="slide-title">Сколько стоят ключевые системы по отдельности</h2>
+          </div>
+          <span class="badge badge-info">Проверено: дек. 2026</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="grid-2">
+            <div class="card" style="padding: var(--ds-space-4);">
+              <div class="card-title">1С, проверка контрагентов и ЭДО</div>
+              <table class="ds-table">
+                <thead>
+                  <tr>
+                    <th>Система / сервис</th>
+                    <th class="num">Цена (2026)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>1С:Фреш ПРОФ (5 сеансов, облако)</td><td class="num">57 000 ₽/год</td></tr>
+                  <tr><td>1С:УТ 11 ПРОФ / КА 2 / ERP 2 (коробка)</td><td class="num">39,7 / 108 / 755,6 тыс. ₽</td></tr>
+                  <tr><td>1С:КП (ИТС) ПРОФ (вкл. 1С-ЭДО + Сверка 2.0)</td><td class="num">68 400 – 75 924 ₽/год</td></tr>
+                  <tr><td>1СПАРК Риски (базовый / Плюс 150 справок)</td><td class="num">4 100 / 25 500–29 000 ₽/год</td></tr>
+                  <tr><td>Контур.Фокус веб (Баз. / Премиум)</td><td class="num">28,5–36 / ~89 тыс. ₽/год</td></tr>
+                  <tr><td>Контур.Фокус для 1С + API (Баз. / Оптим.)</td><td class="num">24,1 + 66–110 тыс. ₽/год</td></tr>
+                  <tr><td>Контур.Диадок модуль 1С (Старт / Унив.)</td><td class="num">6 900 / 20 100 ₽/год*</td></tr>
+                  <tr><td>Saby ЭДО (1 200 / 3 000 док.) + Автосверка</td><td class="num">11,8 / 28 тыс. + от 7 тыс. ₽</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="card" style="padding: var(--ds-space-4);">
+              <div class="card-title">CRM, LegalTech, ЭЗП и внедрение</div>
+              <table class="ds-table">
+                <thead>
+                  <tr>
+                    <th>Система / услуга</th>
+                    <th class="num">Цена (2026)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Битрикс24 Стандарт (50 сотр., годовой)</td><td class="num">67 080 ₽/год</td></tr>
+                  <tr><td>Битрикс24 Проф (100 сотр., годовой)</td><td class="num">134 280 ₽/год</td></tr>
+                  <tr><td>Модуль АКАМ для 1С (ориентир постав.)</td><td class="num">от 129 900 ₽</td></tr>
+                  <tr><td>XSUD (1 рабочее место, до 9 польз.)</td><td class="num">57 000 – 60 000 ₽/год</td></tr>
+                  <tr><td>Case.one (Баз. / «ПравоДепартамент»)</td><td class="num">84 000 / 102 000 ₽/год</td></tr>
+                  <tr><td>ЭЗП Почты России (1 заказное письмо)</td><td class="num">118,34 ₽ / шт.</td></tr>
+                  <tr><td>УКЭП + КриптоПро 5.0 + токен + МЧД</td><td class="num">~7 000 – 10 000 ₽ / место</td></tr>
+                  <tr><td>Час 1С-франчайзи (регионы / МСК)</td><td class="num">2,0–3,5 / 3,2–4,5 тыс. ₽/ч</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="callout">
+            * Модуль Диадока для 1С лицензируется на каждый ИНН и не работает в 1С:Фреш. «Мой Арбитр», КАД, Госуслуги/ФССП, запросы счетов в ФНС и поиск в ЕФРСБ — <strong>0 ₽</strong>.
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">Публичные прайсы РФ на 2026 год · Госсервисы («Мой Арбитр», ФССП, ФНС, ЕФРСБ) — 0 ₽</span>
+          <span class="tabular">Слайд 09 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 10: БЮДЖЕТ МАЛЫЙ B2B ==================== -->
+      <section class="slide" data-title="Бюджет запуска: Малый B2B (5–10 сотрудников)">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">ПРОФИЛЬ 1 · МАЛЫЙ B2B (5–10 СОТР., ДО 300 УПД/МЕС, ЮРИСТ НА АУТСОРСЕ)</div>
+            <h2 class="slide-title">Затраты на запуск: Малый B2B (поверх 1С)</h2>
+          </div>
+          <span class="badge badge-success">Без лишнего LegalTech</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="grid-2" style="flex: 1;">
+            <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: var(--ds-space-2);">
+                  <span class="badge badge-primary">Минимальный запуск</span>
+                  <span class="card-label">Год 2+: ~10–14 тыс. ₽/год</span>
+                </div>
+                <div class="kpi-value" style="margin-bottom: var(--ds-space-3);">39 – 56 тыс. ₽</div>
+                <table class="ds-table">
+                  <tbody>
+                    <tr><td>1СПАРК Риски (базовый)</td><td class="num">4 100 ₽</td></tr>
+                    <tr><td>1С-ЭДО + 1С:Сверка 2.0 (в ИТС)</td><td class="num">0 ₽</td></tr>
+                    <tr><td>ЭП, КриптоПро, токен, 1 МЧД</td><td class="num">7 000 – 10 000 ₽</td></tr>
+                    <tr><td>ЭЗП Почты (20–30 претензий)</td><td class="num">2 400 – 3 600 ₽</td></tr>
+                    <tr><td>Настройка 1С (лимиты, стоп-листы, 8–12 ч)</td><td class="num">25 600 – 38 400 ₽</td></tr>
+                    <tr class="total-row"><td>Итого Год 1 (поверх 1С)</td><td class="num">39 100 – 56 100 ₽</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="card-label" style="margin-top: var(--ds-space-3);">Если 1С нет: +57 000 ₽/год за 1С:Фреш ПРОФ (5 сеансов).</p>
+            </div>
+
+            <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; border-color: var(--ds-primary);">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: var(--ds-space-2);">
+                  <span class="badge badge-success">Рекомендованный запуск</span>
+                  <span class="card-label">Год 2+: ~120–155 тыс. ₽/год</span>
+                </div>
+                <div class="kpi-value kpi-value-primary" style="margin-bottom: var(--ds-space-3);">180 – 253 тыс. ₽</div>
+                <table class="ds-table">
+                  <tbody>
+                    <tr><td>1СПАРК Плюс или Контур.Фокус (баз.)</td><td class="num">25 500 – 36 000 ₽</td></tr>
+                    <tr><td>Saby 1 200 + Автосверка / Диадок 1С</td><td class="num">18 800 – 26 000 ₽</td></tr>
+                    <tr><td>Битрикс24 Стандарт + SMS/Telegram</td><td class="num">67 080 – 82 100 ₽</td></tr>
+                    <tr><td>ЭП (2 места) + ЭЗП (50 претензий)</td><td class="num">15 900 – 20 900 ₽</td></tr>
+                    <tr><td>Внедрение 1С↔CRM и роботы (15–25 ч)</td><td class="num">52 500 – 87 500 ₽</td></tr>
+                    <tr class="total-row"><td>Итого Год 1 (поверх 1С)</td><td class="num">179 780 – 252 500 ₽</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="card-label" style="margin-top: var(--ds-space-3);">Оптимальный баланс: автонапоминания + автосверка + стоп-листы без переплаты за LegalTech.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">Для малого B2B главный эффект даёт связка «лимит в 1С + автонапоминание в CRM + акт сверки по ЭДО»</span>
+          <span class="tabular">Слайд 10 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 11: БЮДЖЕТ СРЕДНИЙ B2B ==================== -->
+      <section class="slide" data-title="Бюджет запуска: Средний B2B (25–50 сотрудников)">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">ПРОФИЛЬ 2 · СРЕДНИЙ B2B (25–50 СОТР., 1–3 ТЫС. УПД/МЕС, ЮРОТДЕЛ 2–3 ЧЕЛ.)</div>
+            <h2 class="slide-title">Затраты на запуск: Средний B2B (поверх 1С)</h2>
+          </div>
+          <span class="badge badge-accent">Сквозной контур + LegalTech</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="grid-2" style="flex: 1;">
+            <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: var(--ds-space-2);">
+                  <span class="badge badge-primary">Минимальный запуск</span>
+                  <span class="card-label">Год 2+: ~290–330 тыс. ₽/год</span>
+                </div>
+                <div class="kpi-value" style="margin-bottom: var(--ds-space-3);">375 – 477 тыс. ₽</div>
+                <table class="ds-table">
+                  <tbody>
+                    <tr><td>Контур.Фокус (баз.) + 1СПАРК Плюс</td><td class="num">54 000 – 65 000 ₽</td></tr>
+                    <tr><td>ЭДО (3 000 док.) + модуль 1С + Автосверка</td><td class="num">35 000 – 50 000 ₽</td></tr>
+                    <tr><td>Битрикс24 Стандарт (50 сотр., годовой)</td><td class="num">67 080 ₽</td></tr>
+                    <tr><td>XSUD облако (2 юриста × 57–60 тыс.)</td><td class="num">114 000 – 120 000 ₽</td></tr>
+                    <tr><td>ЭП (3–4 места) + ЭЗП (100 претензий)</td><td class="num">25 000 – 35 000 ₽</td></tr>
+                    <tr><td>Базовая настройка контура (20–35 ч)</td><td class="num">80 000 – 140 000 ₽</td></tr>
+                    <tr class="total-row"><td>Итого Год 1 (поверх 1С)</td><td class="num">375 080 – 477 080 ₽</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="card-label" style="margin-top: var(--ds-space-2);">Быстрый старт «из коробки» без глубоких кастомных доработок.</p>
+            </div>
+
+            <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; border-color: var(--ds-primary);">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: var(--ds-space-2);">
+                  <span class="badge badge-success">Рекомендованный запуск</span>
+                  <span class="card-label">Год 2+: ~660–820 тыс. ₽/год</span>
+                </div>
+                <div class="kpi-value kpi-value-primary" style="margin-bottom: var(--ds-space-3);">1,07 – 1,46 млн ₽</div>
+                <table class="ds-table">
+                  <tbody>
+                    <tr><td>Фокус для 1С + API Оптим. (+ Премиум)</td><td class="num">134 000 – 223 000 ₽</td></tr>
+                    <tr><td>ЭДО (5 000 док.) + Унив. 1С + Автосверка</td><td class="num">50 000 – 75 000 ₽</td></tr>
+                    <tr><td>Битрикс24 Проф + шлюзы / АКАМ 1С</td><td class="num">130 000 – 160 000 ₽</td></tr>
+                    <tr><td>Case.one «ПравоДепартамент» (3 юриста)</td><td class="num">306 000 ₽</td></tr>
+                    <tr><td>ЭП (5 мест) + ЭЗП по API (250–300 шт.)</td><td class="num">50 000 – 65 000 ₽</td></tr>
+                    <tr><td>Проектное внедрение 1С↔CRM↔ПИР</td><td class="num">400 000 – 630 000 ₽</td></tr>
+                    <tr class="total-row"><td>Итого Год 1 (поверх 1С)</td><td class="num">1 070 000 – 1 459 000 ₽</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="card-label" style="margin-top: var(--ds-space-2);">Если 1С внедряется с нуля: от +357 тыс. ₽ (1С:КА) до 1,5–3+ млн ₽ (ERP).</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">В среднем B2B основная экономия — исключение ручных Excel-реестров между продажами, бухгалтерией и юристами</span>
+          <span class="tabular">Слайд 11 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 12: ГРАФИК БЮДЖЕТОВ + ЛОВУШКИ ==================== -->
+      <section class="slide" data-title="Сравнение бюджетов, скрытые расходы и ROI">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">ЭКОНОМИКА И РИСКИ ВНЕДРЕНИЯ</div>
+            <h2 class="slide-title">Сравнение бюджетов, скрытые расходы и ROI</h2>
+          </div>
+          <span class="badge badge-warning">4 ловушки запуска</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="grid-stage">
+            <!-- Карточка графика строго на --ds-chart-1 / --ds-chart-2, одна ось -->
+            <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom: var(--ds-space-3);">
+                  <div>
+                    <div class="card-title" style="margin-bottom: var(--ds-space-1);">Бюджет владения по сценариям</div>
+                    <div class="card-label">Среднее значение диапазона, тыс. ₽ (поверх действующей 1С)</div>
+                  </div>
+                  <div class="chart-legend">
+                    <span class="legend-item"><span class="legend-swatch swatch-c1"></span>Год 1 (запуск)</span>
+                    <span class="legend-item"><span class="legend-swatch swatch-c2"></span>Год 2+ (владение)</span>
+                  </div>
+                </div>
+
+                <svg viewBox="0 0 640 280" width="100%" height="260" role="img" aria-label="Сравнение бюджетов запуска и второго года владения в тысячах рублей">
+                  <!-- Горизонтальная сетка (0, 500, 1000, 1400 тыс. ₽) -->
+                  <line x1="60" y1="230" x2="620" y2="230" stroke="var(--ds-border)" stroke-width="1"/>
+                  <line x1="60" y1="162" x2="620" y2="162" stroke="var(--ds-border)" stroke-width="1" stroke-dasharray="4 4"/>
+                  <line x1="60" y1="94"  x2="620" y2="94"  stroke="var(--ds-border)" stroke-width="1" stroke-dasharray="4 4"/>
+                  <line x1="60" y1="26"  x2="620" y2="26"  stroke="var(--ds-border)" stroke-width="1" stroke-dasharray="4 4"/>
+
+                  <text x="50" y="234" text-anchor="end" fill="var(--ds-text-muted)" font-size="12">0</text>
+                  <text x="50" y="166" text-anchor="end" fill="var(--ds-text-muted)" font-size="12">500</text>
+                  <text x="50" y="98"  text-anchor="end" fill="var(--ds-text-muted)" font-size="12">1 000</text>
+                  <text x="50" y="30"  text-anchor="end" fill="var(--ds-text-muted)" font-size="12">1 500</text>
+
+                  <!-- 1. Малый Мин: Год 1 = 48 (7px), Год 2 = 12 (2px) -->
+                  <rect x="92"  y="223" width="38" height="7"   rx="4" fill="var(--ds-chart-1)"/>
+                  <text x="111" y="216" text-anchor="middle" fill="var(--ds-text-primary)" font-size="12" font-weight="600">48</text>
+                  <rect x="136" y="227" width="38" height="3"   rx="2" fill="var(--ds-chart-2)"/>
+                  <text x="155" y="220" text-anchor="middle" fill="var(--ds-text-secondary)" font-size="12">12</text>
+                  <text x="133" y="252" text-anchor="middle" fill="var(--ds-text-secondary)" font-size="12" font-weight="500">Малый · Мин.</text>
+
+                  <!-- 2. Малый Реком: Год 1 = 216 (29px), Год 2 = 138 (19px) -->
+                  <rect x="228" y="201" width="38" height="29"  rx="4" fill="var(--ds-chart-1)"/>
+                  <text x="247" y="194" text-anchor="middle" fill="var(--ds-text-primary)" font-size="12" font-weight="600">216</text>
+                  <rect x="272" y="211" width="38" height="19"  rx="4" fill="var(--ds-chart-2)"/>
+                  <text x="291" y="204" text-anchor="middle" fill="var(--ds-text-secondary)" font-size="12">138</text>
+                  <text x="269" y="252" text-anchor="middle" fill="var(--ds-text-secondary)" font-size="12" font-weight="500">Малый · Реком.</text>
+
+                  <!-- 3. Средний Мин: Год 1 = 426 (58px), Год 2 = 310 (42px) -->
+                  <rect x="364" y="172" width="38" height="58"  rx="4" fill="var(--ds-chart-1)"/>
+                  <text x="383" y="165" text-anchor="middle" fill="var(--ds-text-primary)" font-size="12" font-weight="600">426</text>
+                  <rect x="408" y="188" width="38" height="42"  rx="4" fill="var(--ds-chart-2)"/>
+                  <text x="427" y="181" text-anchor="middle" fill="var(--ds-text-secondary)" font-size="12">310</text>
+                  <text x="405" y="252" text-anchor="middle" fill="var(--ds-text-secondary)" font-size="12" font-weight="500">Средний · Мин.</text>
+
+                  <!-- 4. Средний Реком: Год 1 = 1265 (172px), Год 2 = 740 (101px) -->
+                  <rect x="500" y="58"  width="38" height="172" rx="4" fill="var(--ds-chart-1)"/>
+                  <text x="519" y="51"  text-anchor="middle" fill="var(--ds-text-primary)" font-size="12" font-weight="600">1 265</text>
+                  <rect x="544" y="129" width="38" height="101" rx="4" fill="var(--ds-chart-2)"/>
+                  <text x="563" y="122" text-anchor="middle" fill="var(--ds-text-secondary)" font-size="12">740</text>
+                  <text x="541" y="252" text-anchor="middle" fill="var(--ds-text-secondary)" font-size="12" font-weight="500">Средний · Реком.</text>
+                </svg>
+              </div>
+
+              <div class="callout">
+                <strong>Расчёт окупаемости:</strong> при стоимости денег 20–25% годовых сокращение просроченной дебиторки всего на <strong>5 млн ₽</strong> экономит <strong>1,0–1,25 млн ₽/год</strong> — проект окупается за 6–12 месяцев.
+              </div>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap: var(--ds-space-3);">
+              <div class="card-compact">
+                <div class="bullet-head">
+                  <span class="bullet-title">1. «Грязные» договоры в 1С</span>
+                  <span class="badge badge-warning">20–40% часов</span>
+                </div>
+                <p class="bullet-desc">Без заведённых сроков и графиков оплаты контроль просрочки и платёжный календарь не работают.</p>
+              </div>
+              <div class="card-compact">
+                <div class="bullet-head">
+                  <span class="bullet-title">2. Несколько ИНН в группе</span>
+                  <span class="badge badge-warning">×N к ЭДО</span>
+                </div>
+                <p class="bullet-desc">Модуль Диадока для 1С (20 100 ₽) и пакеты ЭДО оплачиваются отдельно на каждое юридическое лицо.</p>
+              </div>
+              <div class="card-compact">
+                <div class="bullet-head">
+                  <span class="bullet-title">3. Обход стоп-листов без регламента</span>
+                  <span class="badge badge-error">Риск саботажа</span>
+                </div>
+                <p class="bullet-desc">Право «Отклонение от условий оплаты» должно быть только у финдиректора/руководителя, а не у РОПа.</p>
+              </div>
+              <div class="callout-warn">
+                <strong>4. Ловушка раннего LegalTech:</strong> покупать Case.one до наведения порядка в договорах, лимитах и ЭДО — значит автоматизировать хаос.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">На графике одна шкала (тыс. ₽); в Год 2+ разовое внедрение уходит и владение дешевеет на 35–75%</span>
+          <span class="tabular">Слайд 12 / 13</span>
+        </footer>
+      </section>
+
+      <!-- ==================== СЛАЙД 13: ДОРОЖНАЯ КАРТА + CTA ==================== -->
+      <section class="slide" data-title="План запуска за 30 дней и итоги">
+        <div class="slide-head">
+          <div>
+            <div class="slide-eyebrow">ПРАКТИЧЕСКИЙ СТАРТ</div>
+            <h2 class="slide-title">Как запустить автоматизацию за 30 дней без боли</h2>
+            <p class="slide-subtitle">Идём от самого высокого ROI (этапы 1–2) к юридической автоматизации (этапы 3–4)</p>
+          </div>
+          <span class="badge badge-success">4 недели до результата</span>
+        </div>
+
+        <div class="slide-body">
+          <div class="steps-row" style="flex: 0 0 auto;">
+            <div class="step-card">
+              <div class="step-bar step-bar-seq-2"></div>
+              <div>
+                <div class="card-label" style="margin-bottom: var(--ds-space-2);">Неделя 1</div>
+                <div class="card-title">Аудит базы 1С</div>
+                <ul class="simple-list">
+                  <li>Вычистить договоры и сроки оплаты</li>
+                  <li>Утвердить кредитные лимиты</li>
+                  <li>Подключить 1СПАРК / Контур.Фокус</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-bar step-bar-seq-3"></div>
+              <div>
+                <div class="card-label" style="margin-bottom: var(--ds-space-2);">Неделя 2</div>
+                <div class="card-title">Стоп-контроль и ЭДО</div>
+                <ul class="simple-list">
+                  <li>Включить запрет отгрузки и стоп-листы</li>
+                  <li>Ограничить роль обхода блокировки</li>
+                  <li>Перевести УПД и акты сверки в ЭДО</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-bar step-bar-seq-4"></div>
+              <div>
+                <div class="card-label" style="margin-bottom: var(--ds-space-2);">Неделя 3</div>
+                <div class="card-title">Автонапоминания</div>
+                <ul class="simple-list">
+                  <li>Запустить платёжный календарь 1С</li>
+                  <li>Включить автописьма за 3 дня до оплаты</li>
+                  <li>Настроить воронку просрочки в CRM</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-bar step-bar-seq-5"></div>
+              <div>
+                <div class="card-label" style="margin-bottom: var(--ds-space-2);">Неделя 4</div>
+                <div class="card-title">Юридический контур</div>
+                <ul class="simple-list">
+                  <li>Подключить ЭЗП Почты России</li>
+                  <li>Запустить XSUD / Case.one (при потоке)</li>
+                  <li>Настроить резерв 63 и контроль ЕФРСБ</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" style="display:flex; align-items:center; justify-content:space-between; gap: var(--ds-space-6); margin-top: auto;">
+            <div>
+              <div class="slide-eyebrow" style="margin-bottom: var(--ds-space-1);">TELEGRAM-КАНАЛ · T.ME/W_MNY</div>
+              <div class="card-title" style="margin-bottom: var(--ds-space-1);">Чек-лист всех 15 точек автоматизации, ссылки на инструкции и смета 2026 — в посте под видео</div>
+              <p class="bullet-desc">Подписывайтесь на канал — разбираем реальный учёт, финансовый контроль и автоматизацию B2B с цифрами и практикой.</p>
+            </div>
+            <div class="card-compact" style="min-width: calc(var(--ds-space-12) * 5); text-align:center;">
+              <div class="card-label">Telegram-канал</div>
+              <div style="margin-top: var(--ds-space-1);">
+                <a class="cta-link" href="https://t.me/w_mny" target="_blank" rel="noopener">t.me/w_mny</a>
+              </div>
+              <div class="card-label" style="margin-top: var(--ds-space-1);">Учёт, контроль и автоматизация</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <span class="foot-dot">Учёт, контроль и автоматизация · t.me/w_mny</span>
+          <span class="tabular">Слайд 13 / 13</span>
+        </footer>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Нижняя панель навигации -->
+  <footer class="hud-bottom" aria-label="Навигация по слайдам">
+    <div class="hud-actions">
+      <button type="button" class="btn" id="btn-prev" aria-label="Предыдущий слайд">← Назад</button>
+      <button type="button" class="btn btn-primary" id="btn-next" aria-label="Следующий слайд">Далее →</button>
+    </div>
+
+    <div class="hud-progress-wrap">
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="progress-fill" style="width: 7.69%;"></div>
+      </div>
+      <div class="slide-counter" id="slide-counter">01 / 13</div>
+    </div>
+
+    <div class="kbd-hint">← / → навигация · N спикеру · G слайды · T тема · H чистый экран · F полный экран</div>
+  </footer>
+
+  <!-- Выдвижная панель спикера справа (клавиша N) -->
+  <aside class="speaker-drawer" id="speaker-drawer" aria-label="Панель выступающего и дикторский текст" aria-hidden="true">
+    <div class="drawer-head">
+      <div class="drawer-meta">
+        <span class="badge badge-primary" id="drawer-slide-badge">Слайд 01 / 13</span>
+        <span class="badge badge-info" id="drawer-duration">~40 сек</span>
+      </div>
+      <div class="drawer-controls">
+        <button type="button" class="btn" id="btn-drawer-font" title="Увеличить/уменьшить шрифт суфлёра">А+</button>
+        <button type="button" class="btn" id="btn-close-drawer" aria-label="Закрыть панель спикера">Закрыть (Esc)</button>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="drawer-body">
+      <div class="drawer-section">
+        <div class="drawer-section-title">Дикторский текст</div>
+        <div class="drawer-script" id="drawer-script"></div>
+      </div>
+
+      <div class="drawer-section" id="drawer-notes-section">
+        <div class="drawer-section-title">Заметки выступающему</div>
+        <ul class="drawer-notes-list" id="drawer-notes"></ul>
+      </div>
+
+      <div class="drawer-section" id="drawer-broll-section">
+        <div class="drawer-section-title">B-roll и скриншоты для монтажа</div>
+        <ul class="drawer-broll-list" id="drawer-broll"></ul>
+      </div>
+    </div>
+
+    <div class="drawer-foot">
+      <div class="hud-actions">
+        <button type="button" class="btn" id="drawer-prev">← Пред.</button>
+        <button type="button" class="btn btn-primary" id="drawer-next">След. →</button>
+      </div>
+      <span class="card-label tabular">Хронометраж: ~9 мин</span>
+    </div>
+  </aside>
+
+  <!-- Модальное окно сетки слайдов (клавиша G) -->
+  <div class="overview-overlay" id="overview-overlay" role="dialog" aria-modal="true" aria-label="Обзор слайдов">
+    <div class="overview-dialog">
+      <div class="overview-head">
+        <h2 class="card-title" style="margin:0;">Навигация по слайдам (13)</h2>
+        <button type="button" class="btn" id="btn-close-overview">Закрыть (Esc)</button>
+      </div>
+      <div class="overview-grid" id="overview-grid"></div>
+    </div>
+  </div>
+
+  <script src="speaker-notes.js"></script>
+  <script>
+    (function () {
+      var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+      var notesData = Array.isArray(window.SPEAKER_NOTES) ? window.SPEAKER_NOTES : [];
+      var viewport = document.getElementById('viewport');
+      var progressFill = document.getElementById('progress-fill');
+      var counterEl = document.getElementById('slide-counter');
+      var btnPrev = document.getElementById('btn-prev');
+      var btnNext = document.getElementById('btn-next');
+      var btnTheme = document.getElementById('btn-theme');
+      var btnHud = document.getElementById('btn-hud');
+      var btnPrint = document.getElementById('btn-print');
+      var btnOverview = document.getElementById('btn-overview');
+      var btnCloseOverview = document.getElementById('btn-close-overview');
+      var overviewOverlay = document.getElementById('overview-overlay');
+      var overviewGrid = document.getElementById('overview-grid');
+
+      var btnNotes = document.getElementById('btn-notes');
+      var speakerDrawer = document.getElementById('speaker-drawer');
+      var btnCloseDrawer = document.getElementById('btn-close-drawer');
+      var btnDrawerFont = document.getElementById('btn-drawer-font');
+      var drawerPrev = document.getElementById('drawer-prev');
+      var drawerNext = document.getElementById('drawer-next');
+      var drawerBody = document.getElementById('drawer-body');
+      var drawerSlideBadge = document.getElementById('drawer-slide-badge');
+      var drawerDuration = document.getElementById('drawer-duration');
+      var drawerScript = document.getElementById('drawer-script');
+      var drawerNotesSection = document.getElementById('drawer-notes-section');
+      var drawerNotes = document.getElementById('drawer-notes');
+      var drawerBrollSection = document.getElementById('drawer-broll-section');
+      var drawerBroll = document.getElementById('drawer-broll');
+
+      var current = 0;
+
+      function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+      function fitViewport() {
+        var hudHidden = document.body.classList.contains('hud-hidden');
+        var padX = hudHidden ? 16 : 40;
+        var padY = hudHidden ? 16 : 124;
+        var availW = Math.max(320, window.innerWidth - padX);
+        var availH = Math.max(180, window.innerHeight - padY);
+        var scale = Math.min(availW / 1280, availH / 720, 1.45);
+        viewport.style.transform = 'scale(' + scale.toFixed(4) + ')';
+      }
+
+      function renderOverview() {
+        overviewGrid.innerHTML = '';
+        slides.forEach(function (sl, idx) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'thumb-btn' + (idx === current ? ' current' : '');
+          b.innerHTML =
+            '<span class="thumb-num">Слайд ' + pad(idx + 1) + '</span>' +
+            '<span class="thumb-title">' + (sl.getAttribute('data-title') || '') + '</span>';
+          b.addEventListener('click', function () {
+            goTo(idx);
+            closeOverview();
+          });
+          overviewGrid.appendChild(b);
+        });
+      }
+
+      function renderDrawer(index) {
+        var item = notesData[index] || { duration: '', script: [], notes: [], broll: [] };
+        drawerSlideBadge.textContent = 'Слайд ' + pad(index + 1) + ' / ' + pad(slides.length);
+        drawerDuration.textContent = item.duration || '';
+        drawerDuration.style.display = item.duration ? '' : 'none';
+
+        drawerScript.innerHTML = '';
+        (item.script || []).forEach(function (para) {
+          var p = document.createElement('p');
+          p.textContent = para;
+          drawerScript.appendChild(p);
+        });
+
+        drawerNotes.innerHTML = '';
+        var notesArr = item.notes || [];
+        drawerNotesSection.style.display = notesArr.length ? '' : 'none';
+        notesArr.forEach(function (note) {
+          var li = document.createElement('li');
+          li.textContent = note;
+          drawerNotes.appendChild(li);
+        });
+
+        drawerBroll.innerHTML = '';
+        var brollArr = item.broll || [];
+        drawerBrollSection.style.display = brollArr.length ? '' : 'none';
+        brollArr.forEach(function (br) {
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = br.url;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = '↗ ' + br.label;
+          li.appendChild(a);
+          if (br.hint) {
+            var span = document.createElement('span');
+            span.className = 'drawer-broll-hint';
+            span.textContent = br.hint;
+            li.appendChild(span);
+          }
+          drawerBroll.appendChild(li);
+        });
+
+        drawerPrev.disabled = index === 0;
+        drawerNext.disabled = index === slides.length - 1;
+        drawerBody.scrollTop = 0;
+      }
+
+      function setDrawerOpen(open) {
+        speakerDrawer.classList.toggle('open', open);
+        speakerDrawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+        btnNotes.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btnNotes.classList.toggle('btn-active', open);
+        if (open) renderDrawer(current);
+      }
+
+      function toggleDrawer() {
+        setDrawerOpen(!speakerDrawer.classList.contains('open'));
+      }
+
+      function goTo(index) {
+        var next = Math.max(0, Math.min(slides.length - 1, index));
+        slides[current].classList.remove('active');
+        current = next;
+        slides[current].classList.add('active');
+        counterEl.textContent = pad(current + 1) + ' / ' + pad(slides.length);
+        progressFill.style.width = (((current + 1) / slides.length) * 100).toFixed(2) + '%';
+        btnPrev.disabled = current === 0;
+        btnNext.disabled = current === slides.length - 1;
+        renderDrawer(current);
+        try { history.replaceState(null, '', '#slide-' + (current + 1)); } catch (e) {}
+      }
+
+      function updateThemeButton() {
+        var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        btnTheme.textContent = isDark ? 'Светлая тема (T)' : 'Тёмная тема (T)';
+      }
+
+      function toggleTheme() {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('deck-theme', next); } catch (e) {}
+        updateThemeButton();
+      }
+
+      function toggleHud() {
+        document.body.classList.toggle('hud-hidden');
+        fitViewport();
+      }
+
+      function openOverview() {
+        renderOverview();
+        overviewOverlay.classList.add('open');
+      }
+
+      function closeOverview() {
+        overviewOverlay.classList.remove('open');
+      }
+
+      btnPrev.addEventListener('click', function () { goTo(current - 1); });
+      btnNext.addEventListener('click', function () { goTo(current + 1); });
+      drawerPrev.addEventListener('click', function () { goTo(current - 1); });
+      drawerNext.addEventListener('click', function () { goTo(current + 1); });
+      btnTheme.addEventListener('click', toggleTheme);
+      btnHud.addEventListener('click', toggleHud);
+      btnPrint.addEventListener('click', function () { window.print(); });
+      btnOverview.addEventListener('click', openOverview);
+      btnCloseOverview.addEventListener('click', closeOverview);
+      btnNotes.addEventListener('click', toggleDrawer);
+      btnCloseDrawer.addEventListener('click', function () { setDrawerOpen(false); });
+      btnDrawerFont.addEventListener('click', function () {
+        var isLarge = speakerDrawer.classList.toggle('large-font');
+        btnDrawerFont.textContent = isLarge ? 'А−' : 'А+';
+      });
+      overviewOverlay.addEventListener('click', function (e) {
+        if (e.target === overviewOverlay) closeOverview();
+      });
+
+      window.addEventListener('resize', fitViewport);
+      window.addEventListener('keydown', function (e) {
+        if (overviewOverlay.classList.contains('open')) {
+          if (e.key === 'Escape') closeOverview();
+          return;
+        }
+        if (e.key === 'Escape' && speakerDrawer.classList.contains('open')) {
+          setDrawerOpen(false);
+          return;
+        }
+        if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
+          e.preventDefault();
+          goTo(current + 1);
+        } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+          e.preventDefault();
+          goTo(current - 1);
+        } else if (e.key === 'Home') {
+          goTo(0);
+        } else if (e.key === 'End') {
+          goTo(slides.length - 1);
+        } else if (e.key === 'n' || e.key === 'N' || e.key === 'т' || e.key === 'Т') {
+          toggleDrawer();
+        } else if (e.key === 't' || e.key === 'T' || e.key === 'е' || e.key === 'Е') {
+          toggleTheme();
+        } else if (e.key === 'h' || e.key === 'H' || e.key === 'р' || e.key === 'Р') {
+          toggleHud();
+        } else if (e.key === 'g' || e.key === 'G' || e.key === 'п' || e.key === 'П') {
+          openOverview();
+        } else if (e.key === 'f' || e.key === 'F' || e.key === 'а' || e.key === 'А') {
+          if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+            document.documentElement.requestFullscreen();
+          } else if (document.fullscreenElement && document.exitFullscreen) {
+            document.exitFullscreen();
+          }
+        } else if (e.key === 'p' || e.key === 'P' || e.key === 'з' || e.key === 'З') {
+          window.print();
+        }
+      });
+
+      var hashMatch = location.hash.match(/^#slide-(\d+)$/);
+      if (hashMatch) {
+        var idx = parseInt(hashMatch[1], 10) - 1;
+        if (!isNaN(idx)) current = Math.max(0, Math.min(slides.length - 1, idx));
+      }
+
+      updateThemeButton();
+      goTo(current);
+      fitViewport();
+    })();
+  </script>
+</body>
+</html>
